@@ -1,0 +1,8 @@
+# Local-only OpenCode files. These contain secrets or machine state.
+opencode/service.json
+opencode/auth.json
+opencode/node_modules/
+
+# Secrets
+.env
+*.env
