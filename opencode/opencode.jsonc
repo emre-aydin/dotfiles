@@ -1,0 +1,26 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openrouter/anthropic/claude-opus-5.5",
+  "agents": {
+    "build": { "model": "openrouter/anthropic/claude-opus-5.5" },
+    "plan": { "model": "openrouter/anthropic/claude-opus-5.5#high" },
+    "explore": { "model": "openrouter/anthropic/claude-haiku-5.5" },
+    "title": { "model": "openrouter/mistralai/mistral-nemo" }
+  },
+  "mcp": {
+    "servers": {
+      "browse": {
+        "type": "local",
+        "command": [
+          "/home/emre/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/home/emre",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
+      }
+    }
+  }
+}
